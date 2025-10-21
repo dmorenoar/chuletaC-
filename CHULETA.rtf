@@ -1,0 +1,127 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2865
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 using System;\
+					\
+public class Program\
+\{\
+	public static void Main()\
+	\{\
+		// / -> cociente 6 / 2 -> 3\
+		// % -> resto 6 % 2 -> 0\
+	\
+		int r = 6;\
+		Console.WriteLine("valor r: " + r++);\
+		Console.WriteLine("Valor de r despu\'e9s" + r);\
+	\
+		int s = 2;\
+		Console.WriteLine("Valor de s" + ++s);\
+		Console.WriteLine("Valor de s despu\'e9s" + s);\
+		\
+		int num = 4;\
+		num++; // num <- num + 1\
+		//->\
+		\
+		num = num / 5;\
+		num /= 5;\
+		\
+		num = num + 3;\
+		num += 3; // num = num + 3;\
+		\
+		Console.WriteLine( 3 > 5 );\
+		\
+		bool isCorrect = (4 > 5 && 10 != 2);\
+		\
+		Console.WriteLine($"el valor es \{isCorrect\}");\
+		\
+		Console.WriteLine( (4 > 5 && 10 != 2) || (num <= 2));\
+		\
+		//Salida por pantalla\
+		Console.WriteLine("Hola!");\
+		/*->*/ Console.WriteLine($"Tu num \{num\} i el bool \{isCorrect\}");\
+		Console.WriteLine("Tu num \{0\} i bool \{1\}",num,isCorrect);\
+		Console.WriteLine("Tu num " + num + " is bool " + isCorrect);\
+		\
+		char letter = 'A';\
+		int numASCII = 'A';\
+		Console.WriteLine($"Valor decimal \{numASCII\} i letra \{letter\}");\
+		\
+		double valor = 10.99;\
+		int valorS = (int) valor;\
+		\
+		Console.WriteLine($"Valor double : \{valor\} - valor int \{valorS\}");\
+		\
+		//int numerito = Convert.ToInt32(Console.ReadLine());\
+		\
+		//int numerazo = Int32.Parse(Console.ReadLine());\
+		\
+		Console.WriteLine("Dame un num");\
+		int luckyNumber; \
+		\
+		if(Int32.TryParse(Console.ReadLine(), out luckyNumber))\{\
+			Console.WriteLine($"Tu num es: \{luckyNumber\}");\
+		\}else\{\
+			Console.WriteLine("ERRORRRR");\
+		\}\
+		\
+		int numerito = Convert.ToInt32(Console.ReadLine());\
+\
+		int number = (4 > 5) ? 4 : 2;\
+		int numerio = ((4 > 5) ? (2 < 2) ? 2 : 1 : 4);\
+		\
+		if( 4 > 5)\{\
+			if( 2 < 2)\{\
+				numerio = 2;\
+			\}else\{\
+				numerio = 1;\
+			\}\
+		\}else\{\
+			numerio = 4;\
+		\}\
+		\
+		string pokemon = "Bulbasaur";\
+		string attack;\
+		Console.WriteLine("Introduce el ataque");\
+		switch (pokemon)\{\
+			case "Charizard":\
+				attack = Console.ReadLine();\
+				if(attack == "Llamarada")\{\
+					Console.WriteLine("Lanzo llamarada");	\
+				\}else if( attack == "Lanzallamas")\{\
+					Console.WriteLine("Lanzo lanzallamas");\
+				\}else\{\
+					Console.WriteLine("No reconozco el ataque");\
+				\}\
+				break;\
+			case "Bulbasaur":\
+				Console.WriteLine("Selecciona el ataque");\
+				Console.WriteLine("1 - Danza p\'e9talo");\
+				Console.WriteLine("2 - Drenadoras");\
+				attack = Console.ReadLine();\
+				switch (Convert.ToInt32(attack))\{\
+					case 1:\
+						Console.WriteLine("Has lanzado danda p\'e9talo");\
+						break;\
+					case 2:\
+						Console.WriteLine("Has lanzado drenadoras");\
+						break;\
+					default:\
+						Console.WriteLine("No reconozco el ataque");\
+						break;\
+				\}\
+				break;\
+			default:\
+				Console.WriteLine("No conozco al pokemon");\
+				break;\
+		\}\
+		\
+		\
+		\
+		\
+		\
+	\}\
+\}}
